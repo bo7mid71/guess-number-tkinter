@@ -27,5 +27,6 @@ When the game ends, you can restart with the **Restart button**.
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/your-username/guess-number-tkinter.git
+git clone https://github.com/bo7mid71/guess-number-tkinter.git
 cd guess-number-tkinter
+
